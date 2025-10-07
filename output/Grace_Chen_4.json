@@ -1,0 +1,8 @@
+{
+    "customer_name": "Grace Chen",
+    "channel": "Email",
+    "complaint_text": "I received the wrong product and need it corrected.",
+    "category": "Delivery",
+    "severity": "Medium",
+    "routed_team": "Logistics Team"
+}

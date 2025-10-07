@@ -1,0 +1,8 @@
+{
+    "customer_name": "joe",
+    "channel": "Email",
+    "complaint_text": "refund money for wrong product",
+    "category": "Refund Request",
+    "severity": "Medium",
+    "routed_team": "Customer Care"
+}

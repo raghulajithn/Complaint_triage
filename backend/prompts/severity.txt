@@ -1,0 +1,5 @@
+Determine the severity of the following complaint based on urgency and tone:
+Options: ["Urgent", "High", "Medium", "Low"]
+
+Complaint:
+{complaint_text}

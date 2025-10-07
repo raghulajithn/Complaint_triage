@@ -1,0 +1,8 @@
+{
+    "customer_name": "Alice Johnson",
+    "channel": "Email",
+    "complaint_text": "I was charged twice for my last order.",
+    "category": "Billing",
+    "severity": "High",
+    "routed_team": "Finance Team"
+}

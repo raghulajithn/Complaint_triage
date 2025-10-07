@@ -1,0 +1,8 @@
+{
+    "customer_name": "Eva Patel",
+    "channel": "Web Form",
+    "complaint_text": "I want a refund for my subscription that was renewed without my consent.",
+    "category": "Refund Request",
+    "severity": "High",
+    "routed_team": "Customer Care"
+}
